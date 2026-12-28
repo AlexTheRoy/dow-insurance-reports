@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-26T22:42:37-06:00",
- "through": "2026-12-25",
+ "updated": "2026-12-28T11:21:32-06:00",
+ "through": "2026-12-27",
  "best": "1pm to 4pm MT",
  "kind": "quote",
  "clear": false,
- "basis": "15.2% of leads in these hours were quoted (41 of 269), against 11.1% at other times. This is an early signal. The gap is small enough that it could change as more leads are quoted.",
+ "basis": "31.2% of leads in these hours were quoted (84 of 269), against 28.5% at other times. This is an early signal. The gap is small enough that it could change as more leads are quoted.",
  "leads": 1080,
- "quoted": 131,
- "sold": 34,
- "upload": 11288
+ "quoted": 315,
+ "sold": 38,
+ "upload": 12008
 }
